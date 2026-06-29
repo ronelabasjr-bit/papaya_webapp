@@ -1,0 +1,17 @@
+# Virtual environment
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Training outputs
+runs/
+output_pred/
+
+# Dataset (if not needed for the web app)
+papaya_dataset/
+
+# Operating system files
+.DS_Store
+Thumbs.db
