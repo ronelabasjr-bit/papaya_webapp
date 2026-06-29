@@ -5,3 +5,7 @@ Pillow
 torch
 torchvision
 PyYAML
+matplotlib
+scipy
+tqdm
+ultralytics
